@@ -1,7 +1,0 @@
-Saggil 2.3.0 - Windows
-1) Download ALL files (Saggil-install.bat + Saggil.part001..005) into ONE folder.
-   Easiest: green "Code" button -> Download ZIP, then extract.
-2) Double-click Saggil-install.bat (it joins the parts, checks the hash, then installs).
-3) If SmartScreen appears: More info -> Run anyway.
-4) Tab recording needs the browser extension loaded manually (Edge/Chrome).
-Known issue: some recordings stop at second 30 during playback.

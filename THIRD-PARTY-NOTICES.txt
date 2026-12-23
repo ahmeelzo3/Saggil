@@ -1,0 +1,24 @@
+Saggil 2.3.0 - Third-party software notices
+====================================================
+
+Saggil includes the following third-party software.
+
+1) Electron (MIT License)
+   Copyright (c) Electron contributors; Copyright (c) 2013-2020 GitHub Inc.
+   Full text: the file "LICENSE" in the application folder.
+
+2) Chromium and its dependencies (various open-source licenses)
+   Full list and texts: the file "LICENSES.chromium.html" in the application folder.
+
+3) FFmpeg 6.1.1 (GNU General Public License v3)
+   File: resources\ffmpeg.exe - a separate program, run by Saggil as a
+   command-line tool for converting recordings to MP4. It is built with
+   --enable-gpl --enable-version3 and includes libx264, libx265, libvpx and other libraries.
+   Full license text: resources\ffmpeg-LICENSE.txt
+   FFmpeg source code: https://ffmpeg.org/releases/ffmpeg-6.1.1.tar.xz
+   Binary build: https://github.com/eugeneware/ffmpeg-static/releases/tag/b6.1.1
+   x264 source: https://code.videolan.org/videolan/x264
+   You may replace resources\ffmpeg.exe with your own build of FFmpeg.
+
+Note: the H.264 and AAC formats may be covered by patents in some countries.
+The licenses above cover the software, not those patents.
